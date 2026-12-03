@@ -1,0 +1,24 @@
+[project]
+name = "arcgeo"
+version = "0.1.0"
+description = "ArcGIS API for Python helper CLI powered by uv"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Matt Wilkie", email = "matt.wilkie@yukon.ca" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "arcgis>=2.4.2",
+    "arcgis-mapping>=4.33.0",
+    "python-dotenv>=1.2.4",
+    "requests-negotiate-sspi>=0.5.2",
+]
+
+[project.scripts]
+arcgeo = "arcgeo:main"
+
+[build-system]
+requires = ["uv_build>=0.9.10,<0.10.0"]
+build-backend = "uv_build"
